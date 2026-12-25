@@ -74,12 +74,18 @@ function setDisabled(){
 }
 async function init(){
   try{
-    let [a,b]=await Promise.all([fetch("./data/catalog.json"),fetch("./data/monitor.json")]);if(!a.ok||!b.ok)throw Error("Could not load catalog.");
-    catalog=await a.json();monitor=await b.json();
+    const embedded=globalThis.RULEGUARD_DATA;
+    if(embedded){
+      catalog=embedded.catalog;monitor=embedded.monitor;
+    }else{
+      let [a,b]=await Promise.all([fetch("./data/catalog.json"),fetch("./data/monitor.json")]);
+      if(!a.ok||!b.ok)throw Error("Could not load catalog.");
+      catalog=await a.json();monitor=await b.json();
+    }
     let firms=[...new Set(catalog.models.map(m=>m.firm))];put("firmCount",firms.length);put("modelCount",catalog.models.length);put("sourceCount",catalog.sources.length);
     for(const f of firms.sort())opt($("firm"),f,f);opt($("firm"),"custom","Custom / not listed");
     $("firm").value="FundingPips";updateModels();updateMonitor();
-  }catch(e){$("loadError").hidden=false;put("loadError","Start the local HTTP server (see README). "+e.message);}
+  }catch(e){$("loadError").hidden=false;put("loadError","Download the latest generated index.html or see the README. "+e.message);}
 }
 $("firm").addEventListener("change",updateModels);$("model").addEventListener("change",renderModel);
 $("riskForm").addEventListener("input",e=>{

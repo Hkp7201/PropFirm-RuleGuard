@@ -15,15 +15,17 @@ An independent **prop-firm rule monitoring and trading-risk planning workspace**
 - Conservative lot rounding, projected SL loss and TP reward, reward/risk, cost-adjusted break-even, daily headroom and planned loss budget.
 - Best-day consistency arithmetic and optional challenge-profit target scenarios.
 
-## Run locally
+## Open the dashboard
 
-Requirements: Python 3.10+ and a modern browser. Node.js 18+ for tests. No package install, account login, API key or private data is needed.
+- **First choice:** [Hosted dashboard](https://hkp7201.github.io/PropFirm-RuleGuard/) after GitHub Pages has been enabled and successfully deployed.
+- **No hosting or installation required:** open [index.html](index.html) in this repository, click the download-raw-file button, and open the downloaded HTML file in any modern browser. It includes the full calculator, styling, catalog and latest generated monitoring snapshot, and works offline.
+- Select your model or click **Load hypothetical example**. Verify the real account's floors, contract specs and restrictions before confirming the calculator.
+
+No Python or Node.js is needed to use the dashboard. For development, requirements are Python 3.10+ and Node.js 18+. Rebuild the single-file dashboard after changing source files or catalog data:
 
 ```sh
-python3 -m http.server 8000
+python3 scripts/build_dashboard.py
 ```
-
-Open http://localhost:8000. The browser reads the JSON catalog; do not simply double-click index.html because local file fetches are restricted. Select a firm/model/phase or use the fictional example. Read the source links and use actual account details before ticking the confirmation box.
 
 ```sh
 npm test
@@ -34,9 +36,9 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 
 1. Push this directory (including hidden .github/workflows) to your repository's default branch.
 2. In GitHub Settings → Actions → General, make sure Actions are enabled and the workflow can write contents as needed. If organization policy forbids updates, use a manually reviewed update or enable this under your policy.
-3. Open Actions → **Test and monitor prop firm rules** → Run workflow. A workflow on the default branch will also run daily at 02:17 UTC (07:47 IST).
-4. Check the workflow summary and data/monitor.json. The dashboard displays this JSON on its next load. A first successful scan establishes an **unreviewed baseline**, not verification; failed access is reported as unavailable. GitHub scheduling may be delayed or disabled for inactive public repositories.
-5. For website hosting, optional: enable GitHub Pages's branch-based publishing from the root of your default branch if your repository visibility and plan allow it; otherwise keep the app local. A Pages deployment on bot-authored commits may require additional hosting configuration.
+3. The workflow runs on updates to main, manual dispatch, and daily at 02:17 UTC (07:47 IST). To start immediately, open Actions → **Test and monitor prop firm rules** → Run workflow (main).
+4. Check the workflow summary and data/monitor.json. The monitor automatically regenerates index.html with the new snapshot and commits both files. A first successful scan establishes an **unreviewed baseline**, not verification; failed access is reported as unavailable. GitHub scheduling may be delayed or disabled for inactive public repositories.
+5. To publish the live website, enable [Settings → Pages](https://github.com/Hkp7201/PropFirm-RuleGuard/settings/pages), then set **Source: GitHub Actions**. Run the workflow once after enabling Pages. The deployment job publishes the regenerated dashboard after the monitor finishes, including on each scheduled scan. The live dashboard URL is https://hkp7201.github.io/PropFirm-RuleGuard/. If Pages is disabled, the monitor still works and you can download index.html.
 
 The monitor respects robots.txt, avoids authentication and cross-host redirects, rate-limits requests and stores fingerprints, candidate numeric percentages, rule-topic mentions and links rather than full articles. Candidate signals are heuristic, can include unrelated example numbers, and are never calculator inputs. It cannot see private dashboards, JavaScript-only or blocked documentation or every model globally. Dynamic page content can cause false positives; a fingerprint may miss changes not represented in extractable HTML. Never equate “unchanged” with complete coverage or current legal terms.
 
@@ -48,7 +50,7 @@ Inspect the official page, compare the applicable contract and all plan versions
 python3 scripts/monitor.py --approve SOURCE_ID --expected-hash OBSERVED_SHA256
 ```
 
-Commit the catalog and monitor state together. This only acknowledges a specific document fingerprint; each profile can still be partial. Review unresolved candidate URLs from overview pages; add only verified official documentation to the source list. Never set missing numbers to zero: null means unknown, zero is an explicitly confirmed absence of a daily limit or zero minimum days as applicable.
+Run python3 scripts/build_dashboard.py and commit the catalog, monitor state and generated index.html together. This only acknowledges a specific document fingerprint; each profile can still be partial. Review unresolved candidate URLs from overview pages; add only verified official documentation to the source list. Never set missing numbers to zero: null means unknown, zero is an explicitly confirmed absence of a daily limit or zero minimum days as applicable.
 
 ## How the calculator works
 
@@ -84,7 +86,8 @@ All official links are in data/catalog.json, with distinct profiles for differen
 
 ## Project layout
 
-- index.html, style.css, app.mjs — responsive browser interface
+- dashboard.template.html, style.css, app.mjs — responsive browser source; index.html is the generated self-contained dashboard
+- scripts/build_dashboard.py — rebuild the single-file dashboard
 - engine.mjs — pure, testable risk math
 - data/catalog.json — reviewed partial rule profiles and official source registry
 - data/monitor.json — generated monitoring state, initially empty
