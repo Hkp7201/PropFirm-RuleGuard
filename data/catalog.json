@@ -1,0 +1,811 @@
+{
+  "schema_version": 1,
+  "editorial_review_date": "2026-12-25",
+  "sources": [
+    {
+      "id": "ftmo-objectives",
+      "title": "FTMO Trading Objectives",
+      "url": "https://ftmo.com/en/trading-objectives/",
+      "discover": false
+    },
+    {
+      "id": "ftmo-1-step",
+      "title": "FTMO 1-Step",
+      "url": "https://ftmo.com/en/1-step-challenge/",
+      "discover": false
+    },
+    {
+      "id": "ftmo-2-step",
+      "title": "FTMO 2-Step",
+      "url": "https://ftmo.com/en/2-step-challenge/",
+      "discover": false
+    },
+    {
+      "id": "fundingpips-pro",
+      "title": "FundingPips 2 Step Pro",
+      "url": "https://help.fundingpips.com/hc/en-us/articles/34502027344017-2-Step-Pro",
+      "discover": false
+    },
+    {
+      "id": "fundingpips-overview",
+      "title": "FundingPips model overview",
+      "url": "https://help.fundingpips.com/hc/en-us/articles/44390730743825-Get-Started",
+      "discover": true
+    },
+    {
+      "id": "fundingpips-flex",
+      "title": "FundingPips 2 Step Flex",
+      "url": "https://help.fundingpips.com/hc/en-us/articles/47835196271249-2-Step-Flex",
+      "discover": false
+    },
+    {
+      "id": "fundingpips-zero",
+      "title": "FundingPips Zero",
+      "url": "https://help.fundingpips.com/hc/en-us/articles/34502157694865-FundingPips-Zero",
+      "discover": false
+    },
+    {
+      "id": "fundednext-stellar1",
+      "title": "FundedNext Stellar 1-Step",
+      "url": "https://help.fundednext.com/en/articles/17252927-stellar-1-step-account",
+      "discover": false
+    },
+    {
+      "id": "fundednext-stellar2",
+      "title": "FundedNext Stellar 2-Step",
+      "url": "https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge",
+      "discover": false
+    },
+    {
+      "id": "fundednext-stellarlite",
+      "title": "FundedNext Stellar Lite",
+      "url": "https://help.fundednext.com/en/articles/17253939-stellar-lite-account",
+      "discover": false
+    },
+    {
+      "id": "fundednext-daily",
+      "title": "FundedNext Daily Loss",
+      "url": "https://help.fundednext.com/en/articles/8019914-what-is-the-maximum-daily-loss-limit",
+      "discover": false
+    },
+    {
+      "id": "fundednext-max",
+      "title": "FundedNext Maximum Loss",
+      "url": "https://help.fundednext.com/en/articles/8019915-what-is-the-maximum-loss-limit",
+      "discover": false
+    },
+    {
+      "id": "blueberry-prime",
+      "title": "Blueberry Funded Prime",
+      "url": "https://help.blueberryfunded.com/en/articles/12136509-what-is-the-prime-challenge",
+      "discover": false
+    },
+    {
+      "id": "blueberry-prime-dd",
+      "title": "Blueberry Prime drawdown",
+      "url": "https://help.blueberryfunded.com/en/articles/12136586-what-are-the-drawdown-limits-on-a-prime-account",
+      "discover": false
+    },
+    {
+      "id": "blueberry-elite",
+      "title": "Blueberry Funded Instant Elite",
+      "url": "https://help.blueberryfunded.com/en/articles/11874076-instant-elite-complete-guide",
+      "discover": false
+    },
+    {
+      "id": "blueberry-elite-dd",
+      "title": "Blueberry Elite drawdown",
+      "url": "https://help.blueberryfunded.com/en/articles/11873884-how-is-drawdown-calculated-on-an-instant-elite-account",
+      "discover": false
+    },
+    {
+      "id": "blueberry-lite-dd",
+      "title": "Blueberry Instant Lite drawdown",
+      "url": "https://help.blueberryfunded.com/en/articles/16386685-how-is-drawdown-calculated-on-instant-lite",
+      "discover": false
+    },
+    {
+      "id": "blueberry-consistency",
+      "title": "Blueberry Instant consistency rules",
+      "url": "https://help.blueberryfunded.com/en/articles/11873962-are-there-consistency-rules-on-instant-funded-accounts",
+      "discover": false
+    },
+    {
+      "id": "blueberry-updates",
+      "title": "Blueberry model changes",
+      "url": "https://help.blueberryfunded.com/en/articles/16390779-what-s-changing-on-17-august-2026",
+      "discover": true
+    },
+    {
+      "id": "blueberry-prime-rewards",
+      "title": "Blueberry Prime rewards",
+      "url": "https://help.blueberryfunded.com/en/articles/12136624-prime-reward-structure",
+      "discover": false
+    },
+    {
+      "id": "blueberry-breaches",
+      "title": "Blueberry account breach guidance",
+      "url": "https://help.blueberryfunded.com/en/articles/15310153-what-rules-can-breach-my-account-and-where-do-i-find-the-limits",
+      "discover": true
+    },
+    {
+      "id": "the5ers-programs",
+      "title": "The5ers program overview",
+      "url": "https://the5ers.com/challenge-programs-bootcamp-high-stakes-hyper-growth-explained/",
+      "discover": true
+    },
+    {
+      "id": "the5ers-high-stakes",
+      "title": "The5ers High Stakes",
+      "url": "https://the5ers.com/high-stakes/",
+      "discover": false
+    },
+    {
+      "id": "the5ers-hyper-growth",
+      "title": "The5ers Hyper Growth",
+      "url": "https://www.the5ers.com/hyper-growth/",
+      "discover": false
+    }
+  ],
+  "models": [
+    {
+      "id": "ftmo-1-evaluation",
+      "firm": "FTMO",
+      "name": "1-Step",
+      "phase": "Evaluation",
+      "daily_pct": 3,
+      "total_pct": 10,
+      "target_pct": 10,
+      "total_mode": "EOD trailing",
+      "daily_mode": "Start-of-day balance − fixed initial-size allowance",
+      "min_days": null,
+      "sources": [
+        "ftmo-objectives",
+        "ftmo-1-step"
+      ],
+      "notes": [
+        "Best Day Rule: 50% of positive-days profit; confirm eligibility calculation and reward rules.",
+        "Check account type, news restrictions, trading hours and agreement."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "consistency_pct": 50,
+      "consistency_basis": "positive days"
+    },
+    {
+      "id": "ftmo-1-funded",
+      "firm": "FTMO",
+      "name": "1-Step",
+      "phase": "Funded",
+      "daily_pct": 3,
+      "total_pct": 10,
+      "target_pct": null,
+      "total_mode": "EOD trailing",
+      "daily_mode": "Start-of-day balance − fixed initial-size allowance",
+      "min_days": null,
+      "sources": [
+        "ftmo-objectives",
+        "ftmo-1-step"
+      ],
+      "notes": [
+        "Best Day Rule: 50% of positive-days profit; confirm eligibility calculation and reward rules.",
+        "Check account type, news restrictions, trading hours and agreement."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "consistency_pct": 50,
+      "consistency_basis": "positive days"
+    },
+    {
+      "id": "ftmo-2-phase-1",
+      "firm": "FTMO",
+      "name": "2-Step",
+      "phase": "Phase 1",
+      "daily_pct": 5,
+      "total_pct": 10,
+      "target_pct": 10,
+      "total_mode": "Static",
+      "daily_mode": "Start-of-day balance − fixed initial-size allowance",
+      "min_days": 4,
+      "sources": [
+        "ftmo-objectives",
+        "ftmo-2-step"
+      ],
+      "notes": [
+        "Selected-country Swing accounts purchased from 17 Dec 2026 can have a 6% Phase 2 target; use actual agreement.",
+        "Check news and weekend rules for Normal vs Swing."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "ftmo-2-phase-2",
+      "firm": "FTMO",
+      "name": "2-Step",
+      "phase": "Phase 2",
+      "daily_pct": 5,
+      "total_pct": 10,
+      "target_pct": 5,
+      "total_mode": "Static",
+      "daily_mode": "Start-of-day balance − fixed initial-size allowance",
+      "min_days": 4,
+      "sources": [
+        "ftmo-objectives",
+        "ftmo-2-step"
+      ],
+      "notes": [
+        "Selected-country Swing accounts purchased from 17 Dec 2026 can have a 6% Phase 2 target; use actual agreement.",
+        "Check news and weekend rules for Normal vs Swing."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "ftmo-2-funded",
+      "firm": "FTMO",
+      "name": "2-Step",
+      "phase": "Funded",
+      "daily_pct": 5,
+      "total_pct": 10,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "Start-of-day balance − fixed initial-size allowance",
+      "min_days": null,
+      "sources": [
+        "ftmo-objectives",
+        "ftmo-2-step"
+      ],
+      "notes": [
+        "Selected-country Swing accounts purchased from 17 Dec 2026 can have a 6% Phase 2 target; use actual agreement.",
+        "Check news and weekend rules for Normal vs Swing."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fp-pro-phase-1",
+      "firm": "FundingPips",
+      "name": "2 Step Pro",
+      "phase": "Phase 1",
+      "daily_pct": 3,
+      "total_pct": 6,
+      "target_pct": 6,
+      "total_mode": "Static",
+      "daily_mode": "3% of higher opening balance/equity",
+      "min_days": 0,
+      "sources": [
+        "fundingpips-pro",
+        "fundingpips-overview"
+      ],
+      "notes": [
+        "New/reset evaluations from 26 Aug 2026 have no minimum days; older terms may require one.",
+        "Evaluation overnight/weekend holding allowed; Master holding requires applicable Swing add-on.",
+        "Master risk-per-idea, lot, news, payout and other restrictions must be checked separately."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fp-pro-phase-2",
+      "firm": "FundingPips",
+      "name": "2 Step Pro",
+      "phase": "Phase 2",
+      "daily_pct": 3,
+      "total_pct": 6,
+      "target_pct": 6,
+      "total_mode": "Static",
+      "daily_mode": "3% of higher opening balance/equity",
+      "min_days": 0,
+      "sources": [
+        "fundingpips-pro",
+        "fundingpips-overview"
+      ],
+      "notes": [
+        "New/reset evaluations from 26 Aug 2026 have no minimum days; older terms may require one.",
+        "Evaluation overnight/weekend holding allowed; Master holding requires applicable Swing add-on.",
+        "Master risk-per-idea, lot, news, payout and other restrictions must be checked separately."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fp-pro-master",
+      "firm": "FundingPips",
+      "name": "2 Step Pro",
+      "phase": "Master",
+      "daily_pct": 3,
+      "total_pct": 6,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "3% of higher opening balance/equity",
+      "min_days": null,
+      "sources": [
+        "fundingpips-pro",
+        "fundingpips-overview"
+      ],
+      "notes": [
+        "New/reset evaluations from 26 Aug 2026 have no minimum days; older terms may require one.",
+        "Evaluation overnight/weekend holding allowed; Master holding requires applicable Swing add-on.",
+        "Master risk-per-idea, lot, news, payout and other restrictions must be checked separately."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-stellar2-phase-1",
+      "firm": "FundedNext",
+      "name": "Stellar 2-Step",
+      "phase": "Phase 1",
+      "daily_pct": 5,
+      "total_pct": 10,
+      "target_pct": 8,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": 5,
+      "sources": [
+        "fundednext-stellar2",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Quick Strike must stay under 30% in challenge.",
+        "Funded rules can differ; confirm risk, IP, EAs, consistency, news and payout terms."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-stellar2-phase-2",
+      "firm": "FundedNext",
+      "name": "Stellar 2-Step",
+      "phase": "Phase 2",
+      "daily_pct": 5,
+      "total_pct": 10,
+      "target_pct": 5,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": 5,
+      "sources": [
+        "fundednext-stellar2",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Quick Strike must stay under 30% in challenge.",
+        "Funded rules can differ; confirm risk, IP, EAs, consistency, news and payout terms."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-stellar2-funded",
+      "firm": "FundedNext",
+      "name": "Stellar 2-Step",
+      "phase": "Funded",
+      "daily_pct": 5,
+      "total_pct": 10,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": null,
+      "sources": [
+        "fundednext-stellar2",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Quick Strike must stay under 30% in challenge.",
+        "Funded rules can differ; confirm risk, IP, EAs, consistency, news and payout terms."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-stellar1-evaluation",
+      "firm": "FundedNext",
+      "name": "Stellar 1-Step",
+      "phase": "Evaluation",
+      "daily_pct": 3,
+      "total_pct": 6,
+      "target_pct": 10,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": 2,
+      "sources": [
+        "fundednext-stellar1",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Challenge Quick Strike must stay under 30%.",
+        "Check funded-specific risk and payout conditions."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-stellar1-funded",
+      "firm": "FundedNext",
+      "name": "Stellar 1-Step",
+      "phase": "Funded",
+      "daily_pct": 3,
+      "total_pct": 6,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": null,
+      "sources": [
+        "fundednext-stellar1",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Challenge Quick Strike must stay under 30%.",
+        "Check funded-specific risk and payout conditions."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-lite-phase-1",
+      "firm": "FundedNext",
+      "name": "Stellar Lite",
+      "phase": "Phase 1",
+      "daily_pct": 4,
+      "total_pct": 8,
+      "target_pct": 8,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": 2,
+      "sources": [
+        "fundednext-stellarlite",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Check Quick Strike, copy trading, IP/VPN, EAs, funded risk and reward cycle in agreement."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-lite-phase-2",
+      "firm": "FundedNext",
+      "name": "Stellar Lite",
+      "phase": "Phase 2",
+      "daily_pct": 4,
+      "total_pct": 8,
+      "target_pct": 4,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": 2,
+      "sources": [
+        "fundednext-stellarlite",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Check Quick Strike, copy trading, IP/VPN, EAs, funded risk and reward cycle in agreement."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fn-lite-funded",
+      "firm": "FundedNext",
+      "name": "Stellar Lite",
+      "phase": "Funded",
+      "daily_pct": 4,
+      "total_pct": 8,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "Initial-size allowance; midnight server-time reset",
+      "min_days": null,
+      "sources": [
+        "fundednext-stellarlite",
+        "fundednext-daily",
+        "fundednext-max"
+      ],
+      "notes": [
+        "Check Quick Strike, copy trading, IP/VPN, EAs, funded risk and reward cycle in agreement."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "bb-prime-phase-1",
+      "firm": "Blueberry Funded",
+      "name": "Prime",
+      "phase": "Phase 1",
+      "daily_pct": 4,
+      "total_pct": 10,
+      "target_pct": 8,
+      "total_mode": "Static",
+      "daily_mode": "Higher opening balance/equity − fixed initial-size allowance",
+      "min_days": null,
+      "sources": [
+        "blueberry-prime",
+        "blueberry-prime-dd",
+        "blueberry-prime-rewards",
+        "blueberry-breaches"
+      ],
+      "notes": [
+        "Funded rewards: 14-day cycle; 3 active days for purchases from 17 Aug 2026, 5 before; active means 0.5% closed profit.",
+        "Prime guide lists no consistency, risk-per-idea or lot-size restriction; confirm account agreement and platform constraints."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "reward_split_pct": 80
+    },
+    {
+      "id": "bb-prime-phase-2",
+      "firm": "Blueberry Funded",
+      "name": "Prime",
+      "phase": "Phase 2",
+      "daily_pct": 4,
+      "total_pct": 10,
+      "target_pct": 6,
+      "total_mode": "Static",
+      "daily_mode": "Higher opening balance/equity − fixed initial-size allowance",
+      "min_days": null,
+      "sources": [
+        "blueberry-prime",
+        "blueberry-prime-dd",
+        "blueberry-prime-rewards",
+        "blueberry-breaches"
+      ],
+      "notes": [
+        "Funded rewards: 14-day cycle; 3 active days for purchases from 17 Aug 2026, 5 before; active means 0.5% closed profit.",
+        "Prime guide lists no consistency, risk-per-idea or lot-size restriction; confirm account agreement and platform constraints."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "reward_split_pct": 80
+    },
+    {
+      "id": "bb-prime-funded",
+      "firm": "Blueberry Funded",
+      "name": "Prime",
+      "phase": "Funded",
+      "daily_pct": 4,
+      "total_pct": 10,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "Higher opening balance/equity − fixed initial-size allowance",
+      "min_days": null,
+      "sources": [
+        "blueberry-prime",
+        "blueberry-prime-dd",
+        "blueberry-prime-rewards",
+        "blueberry-breaches"
+      ],
+      "notes": [
+        "Funded rewards: 14-day cycle; 3 active days for purchases from 17 Aug 2026, 5 before; active means 0.5% closed profit.",
+        "Prime guide lists no consistency, risk-per-idea or lot-size restriction; confirm account agreement and platform constraints."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "reward_split_pct": 80
+    },
+    {
+      "id": "bb-instant-lite",
+      "firm": "Blueberry Funded",
+      "name": "Instant Lite",
+      "phase": "Instant",
+      "daily_pct": 2,
+      "total_pct": 4,
+      "target_pct": null,
+      "total_mode": "Intraday trailing lock at initial balance",
+      "daily_mode": "2% of higher opening balance/equity; 5 PM EST per guide",
+      "min_days": 0,
+      "sources": [
+        "blueberry-lite-dd",
+        "blueberry-consistency",
+        "blueberry-updates",
+        "blueberry-breaches"
+      ],
+      "notes": [
+        "15% best-day share applies to payout for purchases from 17 Aug 2026; earlier accounts differ.",
+        "Confirm actual max lot, prohibited strategies, per-idea cap, next payout and daily reset."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "consistency_pct": 15,
+      "consistency_basis": "payout profit"
+    },
+    {
+      "id": "bb-instant-elite",
+      "firm": "Blueberry Funded",
+      "name": "Instant Elite",
+      "phase": "Instant",
+      "daily_pct": 0,
+      "total_pct": 10,
+      "target_pct": null,
+      "total_mode": "Intraday trailing lock at initial balance",
+      "daily_mode": "No daily drawdown",
+      "min_days": null,
+      "sources": [
+        "blueberry-elite",
+        "blueberry-elite-dd",
+        "blueberry-breaches"
+      ],
+      "notes": [
+        "For current terms, payout requires five active days (0.5% closed profit per day); high-impact news not permitted, inactivity 30 days, copy trading only own accounts subject to policy.",
+        "1.5% max risk per trade idea under current terms; accounts before 12 Mar 2026 have separate policies."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "idea_risk_pct": 1.5,
+      "reward_split_pct": 80
+    },
+    {
+      "id": "bb-1-step",
+      "firm": "Blueberry Funded",
+      "name": "1-Step",
+      "phase": "Evaluation",
+      "daily_pct": 4,
+      "total_pct": 6,
+      "target_pct": 10,
+      "total_mode": "Confirm floor type",
+      "daily_mode": "Confirm daily baseline",
+      "min_days": 3,
+      "sources": [
+        "blueberry-updates",
+        "blueberry-breaches"
+      ],
+      "notes": [
+        "Purchase-date terms and exact drawdown mechanism need review."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "reward_split_pct": 80
+    },
+    {
+      "id": "bb-flex-1",
+      "firm": "Blueberry Funded",
+      "name": "Flex 1-Step",
+      "phase": "Evaluation",
+      "daily_pct": null,
+      "total_pct": 12,
+      "target_pct": 12,
+      "total_mode": "Confirm floor type",
+      "daily_mode": "Confirm daily limit",
+      "min_days": 0,
+      "sources": [
+        "blueberry-updates",
+        "blueberry-breaches"
+      ],
+      "notes": [
+        "Daily limit and other trading restrictions need review."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial",
+      "reward_split_pct": 85
+    },
+    {
+      "id": "fp-flex",
+      "firm": "FundingPips",
+      "name": "2 Step Flex",
+      "phase": "Evaluation",
+      "daily_pct": 4,
+      "total_pct": 12,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "4% of higher opening balance/equity",
+      "min_days": null,
+      "sources": [
+        "fundingpips-flex",
+        "fundingpips-overview"
+      ],
+      "notes": [
+        "Separate reward modes (profit target vs profitable days). Confirm phase, target, purchase date and funded conditions before use."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "fp-zero",
+      "firm": "FundingPips",
+      "name": "Zero",
+      "phase": "Instant",
+      "daily_pct": null,
+      "total_pct": null,
+      "target_pct": null,
+      "total_mode": "Confirm floor type",
+      "daily_mode": "Confirm daily limit",
+      "min_days": null,
+      "sources": [
+        "fundingpips-zero",
+        "fundingpips-overview"
+      ],
+      "notes": [
+        "Source watch only; enter all actual limits from your account agreement."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "5ers-high",
+      "firm": "The5ers",
+      "name": "High Stakes",
+      "phase": "Evaluation",
+      "daily_pct": 5,
+      "total_pct": 10,
+      "target_pct": null,
+      "total_mode": "Static",
+      "daily_mode": "Prior-day higher balance/equity; server reset",
+      "min_days": 3,
+      "sources": [
+        "the5ers-programs",
+        "the5ers-high-stakes"
+      ],
+      "notes": [
+        "Minimum profitable days (not ordinary trading days); each eligible day has a profit threshold. Confirm exact phase target, version, payout and time rules."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "5ers-hyper",
+      "firm": "The5ers",
+      "name": "Hyper Growth",
+      "phase": "Evaluation",
+      "daily_pct": 3,
+      "total_pct": 6,
+      "target_pct": 10,
+      "total_mode": "Static initial stop-out; confirm updated floor after payouts",
+      "daily_mode": "Daily pause, not ordinary breach",
+      "min_days": 0,
+      "sources": [
+        "the5ers-programs",
+        "the5ers-hyper-growth"
+      ],
+      "notes": [
+        "Daily pause and stop-out are different mechanisms. Confirm account phase and any withdrawal effects."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "5ers-bootcamp",
+      "firm": "The5ers",
+      "name": "Bootcamp",
+      "phase": "Evaluation",
+      "daily_pct": null,
+      "total_pct": 5,
+      "target_pct": null,
+      "total_mode": "Confirm phase stop-out",
+      "daily_mode": "Confirm evaluation/funded daily pause",
+      "min_days": 0,
+      "sources": [
+        "the5ers-programs"
+      ],
+      "notes": [
+        "Different phases and funded terms; enter actual phase targets and dashboard floors."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    },
+    {
+      "id": "5ers-pro",
+      "firm": "The5ers",
+      "name": "Pro Growth",
+      "phase": "Evaluation",
+      "daily_pct": 3,
+      "total_pct": 6,
+      "target_pct": 10,
+      "total_mode": "Static; confirm floor",
+      "daily_mode": "Daily loss",
+      "min_days": 3,
+      "sources": [
+        "the5ers-programs",
+        "the5ers-hyper-growth"
+      ],
+      "notes": [
+        "Minimum profitable days; confirm profit-day threshold, payout and trading policies."
+      ],
+      "reviewed_on": "2026-12-25",
+      "coverage": "partial"
+    }
+  ]
+}

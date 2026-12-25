@@ -1,0 +1,67 @@
+name: Test and monitor prop firm rules
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    paths:
+      - 'engine.mjs'
+      - 'app.mjs'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'data/catalog.json'
+      - '.github/workflows/check.yml'
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm test
+      - run: python -m unittest discover -s tests -p 'test_*.py'
+      - run: node --check app.mjs
+  monitor:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: rules-monitor
+      cancel-in-progress: false
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/monitor.py
+      - name: Report watch results
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          state=json.load(open('data/monitor.json'))
+          print('### Official source check')
+          for ident,row in state['sources'].items():
+              print(f"- **{ident}**: {row['status']}")
+          print(f"New or pending candidate URLs: {len(state['candidates'])}")
+          print("A changed or unavailable source is NOT automatically approved.")
+          PY
+      - name: Commit monitor status (no automated rule changes)
+        run: |
+          git config user.name "ruleguard-monitor[bot]"
+          git config user.email "ruleguard-monitor@users.noreply.github.com"
+          git add data/monitor.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: update official rule source watch"
+          git push origin HEAD

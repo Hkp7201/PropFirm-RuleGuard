@@ -1,0 +1,1 @@
+{"name":"propfirm-ruleguard","version":"1.0.0","private":true,"description":"Evidence-linked prop firm rule monitor and hypothetical position risk calculator","type":"module","scripts":{"test":"node --test tests/*.test.mjs","serve":"python3 -m http.server 8000"}}

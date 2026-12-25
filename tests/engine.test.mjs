@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate,staticFloor,trailingFloor,consistency} from '../engine.mjs';
+const p={initial:10000,equity:10000,dailyFloor:9700,totalFloor:9400,noDaily:false,openRisk:0,reserve:10,riskPct:1,trades:3,entry:2000,sl:1995,tp:2010,tickSize:.01,tickValue:1,lotStep:.01,minLot:.01,cost:0,slippage:0,maxLot:100,ideaCapCash:0,noIdeaCap:true,existingIdeaRisk:0,side:"buy",confirmed:true};
+test("gold sizing floors to lot increment",()=>{let r=calculate(p);assert.equal(r.lots,.19);assert.equal(r.loss,95);assert.equal(r.reward,190);assert.equal(r.rr,2);assert.ok(r.worstPlanLoss<=r.remaining)});
+test("equity breach or minimum lot prevents trade",()=>{assert.equal(calculate({...p,equity:9600}).lots,0);assert.equal(calculate({...p,minLot:1}).lots,0)});
+test("existing risk and reserve are deducted",()=>{const r=calculate({...p,openRisk:200});assert.equal(r.lots,.06);assert.ok(r.worstPlanLoss<=90)});
+test("idea cap and absolute lot limit",()=>{assert.equal(calculate({...p,noIdeaCap:false,ideaCapCash:50,existingIdeaRisk:25}).lots,.05);assert.equal(calculate({...p,maxLot:.08}).lots,.08)});
+test("sell direction and fees/slippage",()=>{const r=calculate({...p,side:"sell",sl:2005,tp:1990,cost:7,slippage:2});assert.ok(r.lots<=.19);assert.ok(r.rr<2)});
+test("missing or unsafe inputs rejected",()=>{for(const m of [{confirmed:false},{sl:2001},{tickValue:0},{riskPct:""},{dailyFloor:""},{reserve:0},{trades:1.5}])assert.throws(()=>calculate({...p,...m}))});
+test("no daily floor uses total only",()=>{assert.ok(calculate({...p,noDaily:true,dailyFloor:"",riskPct:3,trades:1}).lots>.19)});
+test("floor calculations",()=>{assert.equal(staticFloor(10000,6),9400);assert.equal(trailingFloor(10000,4,10300,true),9900);assert.equal(trailingFloor(10000,4,11000,true),10000)});
+test("consistency arithmetic",()=>{assert.deepEqual(consistency(150,500,15),{share:30,required:1000,additional:500,meets:false})});

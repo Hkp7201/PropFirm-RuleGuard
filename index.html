@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PropFirm RuleGuard — Risk planning workspace</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="mark" aria-hidden="true">R</span><span>RuleGuard<small>PROP FIRM RISK LAB</small></span></a><nav><a href="#rules">Account rules</a><a href="#calculator">Calculator</a><a href="#monitor">Source monitor</a></nav><span class="status-pill"><span class="dot"></span> Educational planning</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">TRADER WORKSPACE</p><h1>Know the rules.<br><em>Plan the risk.</em></h1><p>Compare account models, watch official rule pages and calculate hypothetical position sizes before putting a trade at risk.</p></div><div class="hero-meta"><div><strong id="firmCount">—</strong><span>Firms</span></div><div><strong id="modelCount">—</strong><span>Model / phase profiles</span></div><div><strong id="sourceCount">—</strong><span>Official sources</span></div></div></section>
+<div id="loadError" class="notice error" hidden></div>
+<div class="workspace">
+<aside id="rules" class="panel">
+<div class="section-head"><div><p class="eyebrow">01 · ACCOUNT</p><h2>Rule profile</h2></div><span id="confidence" class="badge">Partial</span></div>
+<label>Prop firm<select id="firm"></select></label>
+<label>Account model & phase<select id="model"></select></label>
+<div class="rule-grid">
+<div><span>Daily limit</span><strong id="ruleDaily">—</strong></div>
+<div><span>Total limit</span><strong id="ruleTotal">—</strong></div>
+<div><span>Profit target</span><strong id="ruleTarget">—</strong></div>
+<div><span>Trade / active days</span><strong id="ruleDays">—</strong></div>
+</div>
+<dl class="rule-details"><dt>Total drawdown</dt><dd id="ruleMode">—</dd><dt>Daily calculation</dt><dd id="ruleBasis">—</dd><dt>Risk per idea</dt><dd id="ruleIdea">—</dd><dt>Consistency</dt><dd id="ruleConsistency">—</dd></dl>
+<h3>Account-specific notes</h3><ul id="ruleNotes" class="muted-list"></ul>
+<div class="notice" id="sourceWarning"></div>
+<details><summary>Official rule sources</summary><ul id="ruleSources" class="sources"></ul></details>
+<div class="callout"><h3>Before placing an order</h3><p>Verify your purchase date, account add-ons, daily reset time, actual equity floors, trade-idea exposure, position cap, news and holding restrictions, IP/VPN, copy trading, EAs, minimum days, consistency and payout terms.</p></div>
+</aside>
+<section class="panel" id="calculator">
+<div class="section-head"><div><p class="eyebrow">02 · TRADE PLAN</p><h2>Position size calculator</h2></div><button type="button" id="demo" class="secondary">Load hypothetical example</button></div>
+<p class="sub">All cash amounts must use your account currency. A profile is not proof that an order is permitted.</p>
+<form id="riskForm" autocomplete="off">
+<div class="form-block"><h3>Account limits</h3><div class="inputs">
+<label>Account currency<input id="currency" value="USD" maxlength="3"></label>
+<label>Initial account size<input id="initial" type="number" min="1" step="any" placeholder="10000"></label>
+<label>Current equity<input id="equity" type="number" min="1" step="any" placeholder="10000"></label>
+<label>Current closed balance<input id="balance" type="number" min="0" step="any" placeholder="Optional"></label>
+<label>Confirmed evaluation target (%)<input id="targetPct" type="number" min="0" max="100" step="any" placeholder="Optional; 0 if none"></label>
+<label>Daily equity floor<input id="dailyFloor" type="number" min="0" step="any" placeholder="From dashboard"></label>
+<label class="check-line"><input id="noDaily" type="checkbox"> Confirm no daily limit applies</label>
+<label>Total equity floor<input id="totalFloor" type="number" min="0" step="any" placeholder="From dashboard"></label>
+<label>Further loss on open trades<input id="openRisk" type="number" min="0" step="any" placeholder="From current equity"></label>
+<label>Cash safety reserve<input id="reserve" type="number" min="0.01" step="any" placeholder="Required positive buffer"></label>
+<label>Personal risk per trade (%)<input id="riskPct" type="number" min=".01" max="100" step="any" placeholder="Your own limit"></label>
+<label>Planned trades before reset<input id="trades" type="number" min="1" step="1" placeholder="3"></label>
+<label>Max lots allowed for this trade<input id="maxLot" type="number" min=".000000001" step="any" placeholder="Firm / margin / platform cap"></label>
+<label>Trade-idea risk cap (cash)<input id="ideaCapCash" type="number" min="0" step="any" placeholder="From agreement"></label>
+<label class="check-line"><input id="noIdeaCap" type="checkbox"> Confirm no idea risk cap applies</label>
+<label>Existing risk on same idea<input id="existingIdeaRisk" type="number" min="0" step="any" placeholder="Cash including related trades"></label>
+</div><p class="field-note">Use current dashboard floors including any trailing high-water mark. Do not substitute today's balance for yesterday's reset baseline. Enter the additional unrealized loss that other positions could incur from current equity; don't double-count loss already reflected in equity.</p></div>
+<div class="form-block"><h3>Entry & contract specifications</h3><div class="inputs">
+<label>Instrument label<input id="symbol" placeholder="XAUUSD"></label>
+<label>Side<select id="side"><option value="buy">Buy (long)</option><option value="sell">Sell (short)</option></select></label>
+<label>Entry price<input id="entry" type="number" step="any" min="0"></label>
+<label>Stop loss (SL)<input id="sl" type="number" step="any" min="0"></label>
+<label>Take profit (TP)<input id="tp" type="number" step="any" min="0"></label>
+<label>Tick size (price increment)<input id="tickSize" type="number" step="any" min="0"></label>
+<label>Tick value per lot (cash)<input id="tickValue" type="number" step="any" min="0"></label>
+<label>Lot step<input id="lotStep" type="number" step="any" min="0"></label>
+<label>Minimum lot<input id="minLot" type="number" step="any" min="0"></label>
+<label>Round-trip costs per lot<input id="cost" type="number" step="any" min="0" placeholder="Commission + other costs"></label>
+<label>Adverse slippage (ticks)<input id="slippage" type="number" step="any" min="0" placeholder="Estimated each exit"></label>
+</div><p class="field-note">Obtain tick size/value, minimum size, increment, and costs from your broker's symbol specification. FX conversion and margin are not automatically calculated. Market gaps and slippage can exceed the estimate.</p></div>
+<label class="check-line confirmation"><input id="confirmed" type="checkbox"> I checked my exact account rules, current dashboard floors, contract specs, all non-numeric restrictions and available margin. This is hypothetical planning, not trade approval.</label>
+<button class="primary" type="submit">Calculate position size</button>
+<div class="notice error" id="calcError" hidden role="alert"></div>
+</form>
+<section id="results" class="results" hidden aria-live="polite"><div class="result-head"><span id="resultStatus" class="badge"></span><span>Rounded down to lot increment</span></div><div class="main-result"><div><span>Calculated maximum lots</span><strong id="lots">—</strong></div><div><span>Net reward : risk</span><strong id="rr">—</strong></div></div><div class="result-grid"><div><span>Estimated SL loss</span><strong id="loss">—</strong></div><div><span>Estimated TP profit</span><strong id="reward">—</strong></div><div><span>Available cash headroom</span><strong id="remaining">—</strong></div><div><span>Effective risk cap</span><strong id="riskCap">—</strong></div><div><span>Cost-adjusted break-even</span><strong id="breakEven">—</strong></div><div><span>Loss if all planned trades hit SL</span><strong id="worst">—</strong></div></div>
+<div class="buffer"><div><span>Planned losses</span><span id="bufferLabel">—</span></div><div class="track"><div id="bufferBar"></div></div></div>
+<div class="strategy"><h3>Risk-control plan</h3><ul id="plan" class="muted-list"></ul></div><p class="field-note">Neither the estimated stop loss nor positive reward-to-risk guarantees a fill, payout, or passing an evaluation.</p></section>
+</section>
+</div>
+<div class="lower">
+<section class="panel" id="consistency"><div class="section-head"><div><p class="eyebrow">03 · PAYOUT CHECK</p><h2>Consistency calculator</h2></div></div><p class="sub">Use only if the applicable rule is explicitly a best-day share of the relevant profit base.</p><div class="inputs"><label>Largest positive day<input id="bestDay" type="number" min="0" step="any" placeholder="150"></label><label>Relevant profit base<input id="totalProfit" type="number" min="0" step="any" placeholder="500"></label><label>Allowed best-day share (%)<input id="maxShare" type="number" min=".01" max="100" step="any" placeholder="15"></label></div><button type="button" class="secondary" id="consistencyCalc">Check share</button><div class="notice" id="consistencyResult" hidden></div></section>
+<section class="panel" id="monitor"><div class="section-head"><div><p class="eyebrow">04 · RULE MONITOR</p><h2>Source change watch</h2></div><span class="badge" id="monitorBadge">Not run</span></div><p id="monitorSummary" class="sub">Scheduled GitHub Actions check registered sources daily. A changed document stays flagged until reviewed.</p><div id="monitorCounts" class="rule-grid"></div><details><summary>All registered sources</summary><ul id="monitorSources" class="sources"></ul></details><p class="field-note">The monitor compares normalized content fingerprints; it does not interpret changes or certify current account terms. Newly discovered candidate pages require review.</p></section>
+</div>
+<footer>RuleGuard · Independent educational tool. Not affiliated with any listed firm. No orders are sent. No credentials or account data are collected.</footer>
+</main><script type="module" src="./app.mjs"></script>
+</body></html>
