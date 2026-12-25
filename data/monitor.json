@@ -1,5 +1,722 @@
 {
-  "checked_at": null,
-  "sources": {},
-  "candidates": []
+  "checked_at": "2026-12-25T18:17:50+00:00",
+  "sources": {
+    "ftmo-objectives": {
+      "baseline_hash": "3d2b9225f1de5e168e00d20da1cd074fadb79dc85bad611e64b62e3f5c81a90d",
+      "observed_hash": "3d2b9225f1de5e168e00d20da1cd074fadb79dc85bad611e64b62e3f5c81a90d",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://ftmo.com/en/trading-objectives/",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            3.0,
+            5.0
+          ],
+          "total_loss": [
+            10.0
+          ],
+          "profit_target": [
+            6.0,
+            10.0
+          ],
+          "consistency": [
+            30.0,
+            50.0,
+            60.0,
+            62.5
+          ]
+        },
+        "topic_mentions": [
+          "payout",
+          "minimum_days",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://ftmo.com/en/trading-objectives/"
+    },
+    "ftmo-1-step": {
+      "baseline_hash": "6d367cd6e8afa7fdbd94a4ac2d01cf7d3bfe9aa9fd5323cdd8fc2ada1869af32",
+      "observed_hash": "6d367cd6e8afa7fdbd94a4ac2d01cf7d3bfe9aa9fd5323cdd8fc2ada1869af32",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://ftmo.com/en/1-step-challenge/",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            3.0,
+            10.0,
+            50.0
+          ],
+          "total_loss": [
+            10.0,
+            90.0
+          ],
+          "profit_target": [
+            3.0,
+            10.0,
+            50.0
+          ],
+          "consistency": [
+            3.0,
+            50.0
+          ]
+        },
+        "topic_mentions": [
+          "weekend",
+          "payout",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://ftmo.com/en/1-step-challenge/"
+    },
+    "ftmo-2-step": {
+      "baseline_hash": "f45e058451a6f80ce9562e51eba73718c210b01741d0607098a5610d6955107a",
+      "observed_hash": "f45e058451a6f80ce9562e51eba73718c210b01741d0607098a5610d6955107a",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://ftmo.com/en/2-step-challenge/",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            5.0,
+            10.0,
+            90.0
+          ],
+          "total_loss": [
+            5.0,
+            10.0,
+            90.0
+          ],
+          "profit_target": [
+            5.0,
+            10.0,
+            100.0
+          ]
+        },
+        "topic_mentions": [
+          "weekend",
+          "payout",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://ftmo.com/en/2-step-challenge/"
+    },
+    "fundingpips-pro": {
+      "status": "fetch_error",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "registered_url": "https://help.fundingpips.com/hc/en-us/articles/34502027344017-2-Step-Pro"
+    },
+    "fundingpips-overview": {
+      "status": "fetch_error",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "registered_url": "https://help.fundingpips.com/hc/en-us/articles/44390730743825-Get-Started"
+    },
+    "fundingpips-flex": {
+      "status": "fetch_error",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "registered_url": "https://help.fundingpips.com/hc/en-us/articles/47835196271249-2-Step-Flex"
+    },
+    "fundingpips-zero": {
+      "status": "fetch_error",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "registered_url": "https://help.fundingpips.com/hc/en-us/articles/34502157694865-FundingPips-Zero"
+    },
+    "fundednext-stellar1": {
+      "baseline_hash": "1f22ce4b2338fbbe9b20288997d23c69ceabb041d98a74d6b48012e1d72de49e",
+      "observed_hash": "1f22ce4b2338fbbe9b20288997d23c69ceabb041d98a74d6b48012e1d72de49e",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.fundednext.com/en/articles/17252927-stellar-1-step-account",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            3.0,
+            6.0
+          ],
+          "total_loss": [
+            3.0,
+            6.0
+          ],
+          "profit_target": [
+            3.0,
+            6.0,
+            10.0,
+            15.0,
+            30.0
+          ],
+          "profit_split": [
+            40.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "weekend",
+          "copy_trading",
+          "ea",
+          "ip",
+          "payout",
+          "minimum_days",
+          "prohibited",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.fundednext.com/en/articles/17252927-stellar-1-step-account"
+    },
+    "fundednext-stellar2": {
+      "baseline_hash": "f907a88f3926ef76af76304800f2608423493656fde564c38d875dc7509d0cdb",
+      "observed_hash": "f907a88f3926ef76af76304800f2608423493656fde564c38d875dc7509d0cdb",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            5.0,
+            10.0
+          ],
+          "total_loss": [
+            5.0,
+            10.0
+          ],
+          "profit_target": [
+            5.0,
+            8.0,
+            10.0,
+            15.0,
+            30.0
+          ],
+          "profit_split": [
+            40.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "weekend",
+          "copy_trading",
+          "ea",
+          "ip",
+          "payout",
+          "minimum_days",
+          "prohibited",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge"
+    },
+    "fundednext-stellarlite": {
+      "baseline_hash": "c6744af063abe329f2394b482bdc286ece2b40bbd7ef656432ea22e4dac294b4",
+      "observed_hash": "c6744af063abe329f2394b482bdc286ece2b40bbd7ef656432ea22e4dac294b4",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.fundednext.com/en/articles/17253939-stellar-lite-account",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            4.0,
+            8.0
+          ],
+          "total_loss": [
+            4.0,
+            8.0,
+            10.0
+          ],
+          "profit_target": [
+            4.0,
+            8.0,
+            30.0
+          ],
+          "profit_split": [
+            40.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "weekend",
+          "copy_trading",
+          "ea",
+          "ip",
+          "payout",
+          "minimum_days",
+          "prohibited",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.fundednext.com/en/articles/17253939-stellar-lite-account"
+    },
+    "fundednext-daily": {
+      "baseline_hash": "cc44e756b9d9638b9192a9c14ccd76605d5ebacf7734a34bee374611622c013a",
+      "observed_hash": "cc44e756b9d9638b9192a9c14ccd76605d5ebacf7734a34bee374611622c013a",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.fundednext.com/en/articles/8019914-what-is-the-maximum-daily-loss-limit",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {},
+        "topic_mentions": [
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.fundednext.com/en/articles/8019914-what-is-the-maximum-daily-loss-limit"
+    },
+    "fundednext-max": {
+      "baseline_hash": "8304ff11aa8e92ea37f856d3f1e68ad5e9befd448c61d06a9021842841f79766",
+      "observed_hash": "8304ff11aa8e92ea37f856d3f1e68ad5e9befd448c61d06a9021842841f79766",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.fundednext.com/en/articles/8019915-what-is-the-maximum-loss-limit",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "total_loss": [
+            6.0,
+            8.0,
+            10.0
+          ]
+        },
+        "topic_mentions": [
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.fundednext.com/en/articles/8019915-what-is-the-maximum-loss-limit"
+    },
+    "blueberry-prime": {
+      "baseline_hash": "2a0b746ac3554c96bf18ca2a732cbe315f18ce010f0156fed0b441f3100d0985",
+      "observed_hash": "2a0b746ac3554c96bf18ca2a732cbe315f18ce010f0156fed0b441f3100d0985",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/12136509-what-is-the-prime-challenge",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            4.0,
+            6.0
+          ],
+          "total_loss": [
+            10.0
+          ],
+          "profit_target": [
+            4.0,
+            6.0,
+            8.0
+          ],
+          "risk_per_idea": [
+            1.5
+          ],
+          "profit_split": [
+            80.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "payout",
+          "position_size",
+          "prohibited",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/12136509-what-is-the-prime-challenge"
+    },
+    "blueberry-prime-dd": {
+      "baseline_hash": "cb9a28bc353e8dc12e6afdeb4be3b24bf0dcaa70ddc53466902c79f8997704e1",
+      "observed_hash": "cb9a28bc353e8dc12e6afdeb4be3b24bf0dcaa70ddc53466902c79f8997704e1",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/12136586-what-are-the-drawdown-limits-on-a-prime-account",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            4.0,
+            10.0
+          ],
+          "total_loss": [
+            10.0
+          ]
+        },
+        "topic_mentions": [
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/12136586-what-are-the-drawdown-limits-on-a-prime-account"
+    },
+    "blueberry-elite": {
+      "baseline_hash": "2540dab87c59d60064e7e440f20d6a742993786938fad39b33b8ed9299a1dc70",
+      "observed_hash": "2540dab87c59d60064e7e440f20d6a742993786938fad39b33b8ed9299a1dc70",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/11874076-instant-elite-complete-guide",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            10.0
+          ],
+          "total_loss": [
+            0.5,
+            1.5,
+            10.0
+          ],
+          "profit_target": [
+            10.0
+          ],
+          "risk_per_idea": [
+            1.5,
+            80.0
+          ],
+          "profit_split": [
+            80.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "weekend",
+          "copy_trading",
+          "ea",
+          "payout",
+          "position_size",
+          "minimum_days",
+          "inactivity",
+          "prohibited",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/11874076-instant-elite-complete-guide"
+    },
+    "blueberry-elite-dd": {
+      "baseline_hash": "90f017cb37cb190fa2d911cd4deadf1824963020e933989977ae36fcbd2689b5",
+      "observed_hash": "90f017cb37cb190fa2d911cd4deadf1824963020e933989977ae36fcbd2689b5",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/11873884-how-is-drawdown-calculated-on-an-instant-elite-account",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "total_loss": [
+            10.0
+          ]
+        },
+        "topic_mentions": [
+          "payout",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/11873884-how-is-drawdown-calculated-on-an-instant-elite-account"
+    },
+    "blueberry-lite-dd": {
+      "baseline_hash": "ab3006f9993e78a8ac74820f0a43b0f5d598c749545453d75aaf1342e6cd0083",
+      "observed_hash": "ab3006f9993e78a8ac74820f0a43b0f5d598c749545453d75aaf1342e6cd0083",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/16386685-how-is-drawdown-calculated-on-instant-lite",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            2.0,
+            4.0
+          ],
+          "total_loss": [
+            2.0,
+            4.0
+          ]
+        },
+        "topic_mentions": [
+          "weekend",
+          "payout",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/16386685-how-is-drawdown-calculated-on-instant-lite"
+    },
+    "blueberry-consistency": {
+      "baseline_hash": "0af2a2e9a2ad53eab40c84343262e608d822e26e72209cacd291eebcea2adb27",
+      "observed_hash": "0af2a2e9a2ad53eab40c84343262e608d822e26e72209cacd291eebcea2adb27",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/11873962-are-there-consistency-rules-on-instant-funded-accounts",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "consistency": [
+            15.0
+          ]
+        },
+        "topic_mentions": [
+          "payout",
+          "position_size",
+          "prohibited",
+          "consistency"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/11873962-are-there-consistency-rules-on-instant-funded-accounts"
+    },
+    "blueberry-updates": {
+      "baseline_hash": "251a44a522def7263ffcce04628e152be62b39e59d208bc040a68af44a31fcac",
+      "observed_hash": "251a44a522def7263ffcce04628e152be62b39e59d208bc040a68af44a31fcac",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/16390779-what-s-changing-on-17-august-2026",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            4.0,
+            80.0
+          ],
+          "total_loss": [
+            4.0,
+            6.0,
+            12.0
+          ],
+          "profit_target": [
+            4.0,
+            6.0,
+            10.0,
+            12.0
+          ],
+          "consistency": [
+            15.0
+          ],
+          "profit_split": [
+            80.0,
+            85.0
+          ]
+        },
+        "topic_mentions": [
+          "payout",
+          "minimum_days",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/16390779-what-s-changing-on-17-august-2026"
+    },
+    "blueberry-prime-rewards": {
+      "baseline_hash": "3fd71eb4757d052b0d9d89dcefd3ac5e6beb3c1b0487b58129fd98c47e60a4d4",
+      "observed_hash": "3fd71eb4757d052b0d9d89dcefd3ac5e6beb3c1b0487b58129fd98c47e60a4d4",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/12136624-prime-reward-structure",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "profit_split": [
+            80.0
+          ]
+        },
+        "topic_mentions": [
+          "payout",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/12136624-prime-reward-structure"
+    },
+    "blueberry-breaches": {
+      "baseline_hash": "5e483d74a924f4ff2816fe4d34a96391e01451e940d69723f9201186dc8849ad",
+      "observed_hash": "5e483d74a924f4ff2816fe4d34a96391e01451e940d69723f9201186dc8849ad",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://help.blueberryfunded.com/en/articles/15310153-what-rules-can-breach-my-account-and-where-do-i-find-the-limits",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "risk_per_idea": [
+            1.5
+          ]
+        },
+        "topic_mentions": [
+          "payout",
+          "position_size",
+          "prohibited",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://help.blueberryfunded.com/en/articles/15310153-what-rules-can-breach-my-account-and-where-do-i-find-the-limits"
+    },
+    "the5ers-programs": {
+      "baseline_hash": "4ad2779af232faeeae441562c745b4ed41e62effd80f596d0ead50a9762e0791",
+      "observed_hash": "4ad2779af232faeeae441562c745b4ed41e62effd80f596d0ead50a9762e0791",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://the5ers.com/challenge-programs-bootcamp-high-stakes-hyper-growth-explained/",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            0.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            10.0
+          ],
+          "total_loss": [
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            10.0
+          ],
+          "profit_target": [
+            0.0,
+            5.0,
+            6.0,
+            10.0,
+            50.0,
+            75.0,
+            80.0,
+            100.0
+          ],
+          "risk_per_idea": [
+            0.5
+          ],
+          "profit_split": [
+            50.0,
+            75.0,
+            80.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "weekend",
+          "copy_trading",
+          "payout",
+          "position_size",
+          "minimum_days",
+          "inactivity",
+          "prohibited",
+          "consistency",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://the5ers.com/challenge-programs-bootcamp-high-stakes-hyper-growth-explained/"
+    },
+    "the5ers-high-stakes": {
+      "baseline_hash": "34fe2a65a3825be7059ea40be52009c71a9e02905c8c88fea003d640bc63e54e",
+      "observed_hash": "34fe2a65a3825be7059ea40be52009c71a9e02905c8c88fea003d640bc63e54e",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://the5ers.com/high-stakes/",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            5.0,
+            10.0
+          ],
+          "total_loss": [
+            5.0,
+            10.0
+          ],
+          "profit_target": [
+            5.0,
+            10.0
+          ],
+          "profit_split": [
+            100.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "weekend",
+          "payout",
+          "position_size",
+          "minimum_days",
+          "inactivity",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://the5ers.com/high-stakes/"
+    },
+    "the5ers-hyper-growth": {
+      "baseline_hash": "c05cb7782716100760b7f38f4621165819291197baab4603fdb55fed41aa057d",
+      "observed_hash": "c05cb7782716100760b7f38f4621165819291197baab4603fdb55fed41aa057d",
+      "status": "baseline_review_required",
+      "checked_at": "2026-12-25T18:17:50+00:00",
+      "resolved_url": "https://www.the5ers.com/hyper-growth/",
+      "error": null,
+      "candidate_signals": {
+        "percent_candidates": {
+          "daily_loss": [
+            3.0,
+            6.0,
+            100.0
+          ],
+          "total_loss": [
+            3.0,
+            6.0,
+            10.0
+          ],
+          "profit_split": [
+            3.0,
+            100.0
+          ]
+        },
+        "topic_mentions": [
+          "news",
+          "weekend",
+          "payout",
+          "position_size",
+          "minimum_days",
+          "inactivity",
+          "drawdown"
+        ]
+      },
+      "registered_url": "https://www.the5ers.com/hyper-growth/"
+    }
+  },
+  "candidates": [
+    "https://help.blueberryfunded.com/en/articles/10886443-3-step-daily-max-drawdown",
+    "https://help.blueberryfunded.com/en/articles/11873884-how-do-you-calculate-drawdown-instant-access-sim-account",
+    "https://help.blueberryfunded.com/en/articles/12076385-2-step-challenge-complete-guide",
+    "https://help.blueberryfunded.com/en/articles/12076564-what-are-the-rules-for-each-synthetic-plan",
+    "https://help.blueberryfunded.com/en/articles/12076581-synthetic-challenge-daily-max-drawdown",
+    "https://help.blueberryfunded.com/en/articles/12087202-lot-size-restriction-rule-for-all-accounts",
+    "https://help.blueberryfunded.com/en/articles/12140976-what-happens-if-you-breach-the-rules-in-the-prime-challenge",
+    "https://help.blueberryfunded.com/en/articles/13756854-how-fast-can-i-withdraw-profits-from-instant-accounts",
+    "https://help.blueberryfunded.com/en/articles/14051055-risk-limiter",
+    "https://help.blueberryfunded.com/en/articles/14070623-1-step-challenge-complete-guide",
+    "https://help.blueberryfunded.com/en/articles/14072474-1-5-risk-per-trade-idea-rule",
+    "https://help.blueberryfunded.com/en/articles/16385107-new-what-are-the-rules-on-an-instant-lite-account",
+    "https://help.blueberryfunded.com/en/articles/16387149-legacy-instant-lite-complete-guide",
+    "https://help.blueberryfunded.com/en/articles/16387798-how-do-payouts-work-on-a-flex-1-step-account",
+    "https://help.blueberryfunded.com/en/articles/16390472-what-are-the-rules-on-a-flex-1-step-account",
+    "https://help.blueberryfunded.com/en/articles/16591514-what-s-the-difference-between-the-1-step-and-the-flex-1-step",
+    "https://help.blueberryfunded.com/en/articles/9812246-does-blueberry-funded-enforce-a-consistency-rule-in-trading",
+    "https://help.blueberryfunded.com/en/collections/14280254-instant-access-sim-accounts",
+    "https://help.blueberryfunded.com/en/collections/14856457-1-step-challenges",
+    "https://help.blueberryfunded.com/en/collections/14857516-2-step-challenge-legacy",
+    "https://help.blueberryfunded.com/en/collections/14857703-synthetic-challenges",
+    "https://help.blueberryfunded.com/en/collections/14861030-trading-rules-guidelines",
+    "https://help.blueberryfunded.com/en/collections/14866223-3-step-challenge",
+    "https://help.blueberryfunded.com/en/collections/15056548-prime-challenge",
+    "https://help.blueberryfunded.com/en/collections/9737770-rewards",
+    "https://the5ers.com/faqs/prohibited-trading-practices/",
+    "https://the5ers.com/market-masters-2026-free-trading-competition/",
+    "https://the5ers.com/market-masters-event-a-20k-free-account/",
+    "https://the5ers.com/pass-the-funded-trader-evaluation-rules-risk-mindset/",
+    "https://the5ers.com/profit-split-and-payouts-explained/",
+    "https://the5ers.com/trading-competition/"
+  ]
 }
